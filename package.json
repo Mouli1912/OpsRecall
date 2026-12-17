@@ -1,0 +1,21 @@
+{
+  "name": "opsrecall",
+  "version": "1.0.0",
+  "description": "a working website for microsoft hackathon",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mouli1912/OpsRecall.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mouli1912/OpsRecall/issues"
+  },
+  "homepage": "https://github.com/Mouli1912/OpsRecall#readme"
+}
